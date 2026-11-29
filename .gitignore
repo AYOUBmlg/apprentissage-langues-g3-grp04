@@ -1,0 +1,33 @@
+# Fichiers locaux et temporaires de cet espace de travail
+/tmp/
+/output/
+
+# Android Studio et IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Gradle et fichiers generes
+.gradle/
+.kotlin/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Cles de signature et configuration locale
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# Publier les APK choisis dans le dossier apk uniquement
+*.apk
+*.aab
+!/apk/*.apk
