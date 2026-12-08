@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/racine"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <Button
+            android:id="@+id/retour"
+            style="@style/BoutonSimple"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/retour" />
+
+        <TextView
+            style="@style/TitreEcran"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/rappel_titre" />
+
+        <TextView
+            style="@style/TexteCourant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/rappel_description" />
+
+        <TextView
+            android:id="@+id/etatRappel"
+            style="@style/PetiteEtiquette"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:accessibilityLiveRegion="polite"
+            android:background="@drawable/fond_carte"
+            android:padding="16dp"
+            android:text="@string/rappel_inactif" />
+
+        <TextView
+            style="@style/TitreEcran"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="@string/rappel_delai"
+            android:textSize="20sp" />
+
+        <RadioGroup
+            android:id="@+id/delaiRappel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:checkedButton="@id/rappelQuinzeMinutes"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/rappelUneMinute"
+                style="@style/ChoixQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:saveEnabled="true"
+                android:text="@string/rappel_une_minute" />
+
+            <RadioButton
+                android:id="@+id/rappelQuinzeMinutes"
+                style="@style/ChoixQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:saveEnabled="true"
+                android:text="@string/rappel_quinze_minutes" />
+
+            <RadioButton
+                android:id="@+id/rappelUneHeure"
+                style="@style/ChoixQuiz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:saveEnabled="true"
+                android:text="@string/rappel_une_heure" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/programmerRappel"
+            style="@style/BoutonPrincipal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/rappel_programmer" />
+
+        <Button
+            android:id="@+id/choisirDateHeure"
+            style="@style/BoutonSimple"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/rappel_choisir_date_heure" />
+
+        <Button
+            android:id="@+id/annulerRappel"
+            style="@style/BoutonSimple"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/rappel_annuler"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/avisNotifications"
+            style="@style/TexteCourant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:accessibilityLiveRegion="polite"
+            android:text="@string/rappel_notifications_desactivees"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/parametresNotifications"
+            style="@style/BoutonSimple"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/rappel_reglages_notifications"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

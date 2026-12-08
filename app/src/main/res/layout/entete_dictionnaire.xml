@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="10dp">
+
+    <Button
+        android:id="@+id/retour"
+        style="@style/BoutonSimple"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/retour" />
+
+    <TextView
+        style="@style/TitreEcran"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/dictionnaire_titre" />
+
+    <TextView
+        style="@style/TexteCourant"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/dictionnaire_description" />
+
+    <EditText
+        android:id="@+id/champRecherche"
+        style="@style/TexteCourant"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/fond_choix"
+        android:hint="@string/dictionnaire_saisie"
+        android:imeOptions="actionSearch"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:maxLength="60"
+        android:minHeight="52dp"
+        android:padding="12dp"
+        android:textColor="@color/encre" />
+
+    <Button
+        android:id="@+id/rechercherMot"
+        style="@style/BoutonPrincipal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/dictionnaire_rechercher" />
+
+    <ProgressBar
+        android:id="@+id/chargementDictionnaire"
+        style="@android:style/Widget.ProgressBar.Horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/vert"
+        android:visibility="gone" />
+
+    <TextView
+        android:id="@+id/messageDictionnaire"
+        style="@style/PetiteEtiquette"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:accessibilityLiveRegion="polite"
+        android:text="@string/dictionnaire_exemple"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/sourceDictionnaire"
+        style="@style/TexteCourant"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoLink="web"
+        android:layout_marginTop="4dp"
+        android:textSize="13sp"
+        android:textColorLink="@color/vert"
+        android:visibility="gone" />
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/fond_carte"
+    android:orientation="vertical"
+    android:padding="17dp">
+
+    <TextView
+        style="@style/PetiteEtiquette"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/niveau" />
+
+    <TextView
+        android:id="@+id/titreLigne"
+        style="@style/TitreEcran"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textSize="22sp" />
+
+    <TextView
+        style="@style/PetiteEtiquette"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="@string/ouvrir_lecon" />
+</LinearLayout>

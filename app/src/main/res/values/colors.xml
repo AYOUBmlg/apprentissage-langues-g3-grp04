@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fond">#F8F8F1</color>
+    <color name="encre">#192C24</color>
+    <color name="texte_secondaire">#476157</color>
+    <color name="vert">#145640</color>
+    <color name="menthe">#E1EFE4</color>
+    <color name="citron">#E7F39A</color>
+    <color name="trait">#CEDDD2</color>
+    <color name="blanc">#FFFFFF</color>
+</resources>

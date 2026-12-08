@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="langue_anglais">Anglais</string>
+    <string name="langue_espagnol">Espagnol</string>
+    <string name="choisir_langue">Choisis une langue</string>
+    <string name="titre_lecon_langue">%1$s · %2$s</string>
+    <string name="nombres">Les nombres de 1 à 5</string>
+    <string name="vie_quotidienne">La vie quotidienne</string>
+    <string name="objectif_nombres_anglais">Apprends à compter de un à cinq en anglais.</string>
+    <string name="objectif_nombres_espagnol">Apprends à compter de un à cinq en espagnol.</string>
+    <string name="objectif_salutations_espagnol">Apprends à saluer, à remercier et à prendre congé en espagnol.</string>
+    <string name="objectif_vie_anglais">Apprends cinq phrases en anglais pour exprimer un besoin, demander un prix ou trouver la gare.</string>
+    <string name="objectif_vie_espagnol">Apprends cinq phrases en espagnol pour exprimer un besoin, demander un prix ou trouver la gare.</string>
+    <string name="question_vers_francais">Que veut dire « %1$s » en français ?</string>
+    <string name="question_vers_langue">Comment dit-on « %1$s » en %2$s ?</string>
+    <string name="explication_traduction">« %1$s » signifie « %2$s ».</string>
+
+    <string name="fr_un">Un</string>
+    <string name="fr_deux">Deux</string>
+    <string name="fr_trois">Trois</string>
+    <string name="fr_quatre">Quatre</string>
+    <string name="fr_cinq">Cinq</string>
+    <string name="en_one">One</string>
+    <string name="en_two">Two</string>
+    <string name="en_three">Three</string>
+    <string name="en_four">Four</string>
+    <string name="en_five">Five</string>
+    <string name="es_uno">Uno</string>
+    <string name="es_dos">Dos</string>
+    <string name="es_tres">Tres</string>
+    <string name="es_cuatro">Cuatro</string>
+    <string name="es_cinco">Cinco</string>
+
+    <string name="es_hola">Hola</string>
+    <string name="es_gracias">Gracias</string>
+    <string name="es_buenas_noches">Buenas noches</string>
+    <string name="es_hasta_luego">Hasta luego</string>
+    <string name="es_adios">Adiós</string>
+    <string name="fr_a_plus_tard">À plus tard</string>
+    <string name="fr_au_revoir">Au revoir</string>
+
+    <string name="fr_jai_faim">J’ai faim</string>
+    <string name="fr_jai_soif">J’ai soif</string>
+    <string name="fr_ou_gare">Où est la gare ?</string>
+    <string name="fr_combien_coute">Combien ça coûte ?</string>
+    <string name="fr_besoin_aide">J’ai besoin d’aide</string>
+    <string name="en_hungry">I’m hungry</string>
+    <string name="en_thirsty">I’m thirsty</string>
+    <string name="en_where_station">Where is the train station?</string>
+    <string name="en_how_much">How much is it?</string>
+    <string name="en_need_help">I need help</string>
+    <string name="es_hambre">Tengo hambre</string>
+    <string name="es_sed">Tengo sed</string>
+    <string name="es_donde_estacion">¿Dónde está la estación de tren?</string>
+    <string name="es_cuanto_cuesta">¿Cuánto cuesta?</string>
+    <string name="es_necesito_ayuda">Necesito ayuda</string>
+</resources>

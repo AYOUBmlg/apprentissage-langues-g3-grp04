@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">@color/vert</item>
+        <item name="android:textColorPrimary">@color/encre</item>
+        <item name="android:windowBackground">@color/fond</item>
+        <item name="android:statusBarColor">@color/fond</item>
+        <item name="android:navigationBarColor">@color/encre</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="PetiteEtiquette">
+        <item name="android:textColor">@color/vert</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TitreEcran">
+        <item name="android:textColor">@color/encre</item>
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:letterSpacing">-0.025</item>
+    </style>
+
+    <style name="TexteCourant">
+        <item name="android:textColor">@color/texte_secondaire</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="BoutonPrincipal" parent="android:style/Widget.Material.Light.Button">
+        <item name="android:background">@drawable/fond_bouton</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:paddingLeft">16dp</item>
+        <item name="android:paddingRight">16dp</item>
+        <item name="android:textColor">@color/blanc</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="BoutonSimple" parent="android:style/Widget.Material.Light.Button.Borderless">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingLeft">8dp</item>
+        <item name="android:paddingRight">8dp</item>
+        <item name="android:textColor">@color/texte_bouton_simple</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="ChoixQuiz" parent="android:style/Widget.Material.Light.CompoundButton.RadioButton">
+        <item name="android:minHeight">53dp</item>
+        <item name="android:paddingStart">10dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:background">@drawable/fond_choix</item>
+        <item name="android:textColor">@color/encre</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:saveEnabled">false</item>
+    </style>
+</resources>
